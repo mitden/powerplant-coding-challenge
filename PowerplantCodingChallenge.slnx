@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PowerplantPlan.Api/PowerplantPlan.Api.csproj" />
+    <Project Path="src/PowerplantPlan.Application/PowerplantPlan.Application.csproj" />
+    <Project Path="src/PowerplantPlan.Domain/PowerplantPlan.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PowerplantPlan.IntegrationTests/PowerplantPlan.IntegrationTests.csproj" />
+    <Project Path="tests/PowerplantPlan.UnitTests/PowerplantPlan.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/Éléments de solution/">
+    <File Path="dockerfile" />
+    <File Path="readme.md" />
+  </Folder>
+</Solution>
